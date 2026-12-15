@@ -2,8 +2,7 @@
 
 An interactive sales dashboard built in Excel from 9,994 order lines.
 
-![Dashboard](screenshots/dashboard.png)
-
+![Dashboard](Screenshots/Dashboard.png)
 ## What it answers
 - Which products, regions and discount levels make or lose money?
 - How are sales and profit changing over time?
