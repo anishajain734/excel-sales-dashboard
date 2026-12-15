@@ -3,6 +3,7 @@
 An interactive sales dashboard built in Excel from 9,994 order lines.
 
 ![Dashboard](Screenshots/Dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## What it answers
 - Which products, regions and discount levels make or lose money?
@@ -26,9 +27,9 @@ An interactive sales dashboard built in Excel from 9,994 order lines.
 - Discount what-if tool
 
 ## Screenshots
-![Forecast](Screenshots/Forecast.png)
-![What-if](Screenshots/What-if.png)
-![Product classes](Screenshots/Product%20Class.png)
+![Forecast](Forecast.png)
+![What-if](What-if.png)
+![Product classes](Product%20Class.png)
 
 ## Tools and skills
 Excel, PivotTables, PivotCharts, slicers, timeline, calculated fields, Forecast Sheet, SUMIFS, what-if analysis, basic VBA.
